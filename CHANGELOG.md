@@ -4,6 +4,14 @@ All notable changes to the ContentHero Skills are documented here. This repo is 
 
 ## [Unreleased]
 
+- `delete_export` removes one export and its file for good.
+
+## 0.2.15
+
+### Added
+
+- `editor.md`: a Comments section on working a project's or card's open threads with `list_comments` and `comment`.
+
 ## 0.2.14
 
 ### Added

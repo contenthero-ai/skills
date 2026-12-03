@@ -154,12 +154,19 @@ of it is a deliverable.
 A render is a job: what is not ready within the call comes back with a `renderId` to read later.
 One frame cannot show pacing; frames across a range can.
 
+## Comments: work the open threads
+
+Reach for `list_comments` when a person says they left notes on a project or a card, or when you pick up work someone reviewed. It returns open threads by default; a thread whose `needsReply` is true has a person's message last and nobody has answered. Skip a thread that names someone else in `addressedTo`: report it and leave it to them. A project comment points at a spot, a clip or a stretch of a track, and the thread shows the clips under it when it was placed and now, so read both before you decide what the person meant.
+
+Work a thread in this order: make the change, `comment` with `reply` saying what changed, then `comment` with `resolve`. When the comment is unclear, reply with the question and leave the thread open: your message is then last, so the thread waits on the person. Start a new thread with `comment` and `create`; on a project it needs an anchor and the revision the anchor was placed against. Comments are never deleted.
+
 ## Exporting the finished piece
 
 `get_schema` with kind `export` first: it tells you what this project can actually be exported as.
 Then `export` to start the render, `get_status` to wait for it, and `get_export` to collect
 the result. `list_exports` lists a project's earlier exports, finished and running: check
 it before exporting again, because a second export of the same edit is a second file the user keeps.
+`delete_export` permanently removes one the user no longer wants (it needs `confirm: true`).
 
 `get_transcript` pulls the spoken text out of a project's media, which is what you want for
 captions, subtitles, or feeding a script back into a card.

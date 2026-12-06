@@ -4,6 +4,8 @@ All notable changes to the ContentHero Skills are documented here. This repo is 
 
 ## [Unreleased]
 
+## 0.2.16
+
 - `delete_export` removes one export and its file for good.
 
 ## 0.2.15

@@ -18,8 +18,8 @@ Most work is for one brand. Settle which one before anything else.
 one:
 
 - **Imported:** pass `websiteUrls` (primary first) and/or the brand's own YouTube or Instagram in
-  `brandAccounts`, with `extract: true`. ContentHero takes the colors, typography, logos and assets
-  from the first website and analyzes every website and those accounts' posts to write the kit's
+  `brandAccounts`, with `extract: true`. ContentHero takes colors and typography from the first website, appends logos and assets
+  from every website, and analyzes every website and those accounts' posts to write the kit's
   empty sections. ⚠️ **It returns IMMEDIATELY, before the kit has any content.** The empty kit is
   the handle and the sections fill in over the next few minutes (longer while a newly linked
   account's posts arrive), so poll `analysisStatus` and `extractionStatus` with `get_brand_kit`
@@ -27,6 +27,13 @@ one:
 - **From a social profile:** pass its url and no name at all. The kit is named after the handle
   and starts ingesting that account's posts.
 - **Empty, or a copy:** just a name, or `duplicateFrom` an existing kit.
+
+Refreshing through `update_brand_kit` with `extract: true` re-reads every website and own readable
+account. Empty fields fill, differing filled fields become suggestions, and logos append. A running
+refresh returns 409. `get_brand_kit` includes open suggestions; `resolveSuggestions` on
+`update_brand_kit` approves or rejects them, with optional `value` for an edited approval. A concurrent
+change during resolution returns a conflict with the current value. Decisions run in order, and
+earlier decisions remain resolved if a later one fails. Sources live on the kit's Sources tab.
 
 Kits are capped by plan, and a duplicate counts against the cap like any other.
 
@@ -41,8 +48,8 @@ Every kit starts with the same eight, and the user can rename them and add their
 | Voice | Voice & Tone, Writing Style, Speaking Style | Every word you draft, written and spoken |
 | Visual | Design Guidelines | Every image, video and layout |
 
-The kit also holds its visual identity as data (logos, colors, typography) and the Social and
-Knowledge tabs: the brand's own profiles and the accounts it watches (`references/research.md`),
+The kit also holds its visual identity as data (logos, colors, typography) and the Sources and
+Knowledge tabs: the brand's websites, own profiles and the accounts it watches (`references/research.md`),
 and everything uploaded about the brand.
 
 **Address a section by its `key`, and find what a section means by its `role`.** The key never

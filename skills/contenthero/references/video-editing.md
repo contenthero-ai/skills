@@ -28,8 +28,9 @@ Everything between is yours to carry out without stopping.
    pick marked.
 9. **File everything as it arrives.** Media brought into the project or the library is named for what
    it is and filed into its folder in the same step (`media-library.md`).
-10. **Edit one working copy.** Duplicate the original project once and edit the copy in place. Save a
-    version before each large batch so any batch can be undone.
+10. **Edit the project itself.** Work in the project itself, so its comments and history stay with it.
+    Save a named version before a large change. Duplicate only when you want a second deliverable, or
+    when the account has no version history and the user agrees.
 11. **Leave nothing orphaned.** An edit that stops using a project module removes it when nothing else
     uses it.
 12. **Report faithfully:** what was done, what was checked, what was not, and every difference from the
@@ -88,7 +89,7 @@ claims. Then write the plan:
   recording) names it and asks. Never design around the gap.
 - **Export intent:** the destination and settings, proposed from the last export.
 
-Build the storyboard in place on the working copy, at its anchors, with real components over real
+Build the storyboard in place in the project, at its anchors, with real components over real
 footage, so that after sign-off it is the finished layer rather than a reference to rebuild. Show a
 frame for every beat, and a short motion test for any treatment the user has not seen move. Present
 plan and storyboard together and build nothing before the sign-off.
@@ -113,7 +114,13 @@ finished.
 
 ### 8 Sound
 Place music and effects under the house sound rules. File anything fetched from outside on arrival.
+End every piece on purpose: fade out whatever is still sounding at the end, over a length that suits it.
 Set levels against the voice, then measure the whole mix.
+
+The voice leads, and nothing competes with it while someone speaks. Lower other sound just before the
+voice enters, so the first word lands clear. Where no one speaks (the opening, a long pause, the
+ending), bring other sound up gradually rather than at once. Judge each project on its own, and leave
+alone what already works. Read the levels (`view` with `levels`) before changing a volume or a keyframe.
 
 ### 9 Review
 Run the whole-video checks below and fix what they find. Only then hand the result to the user, with

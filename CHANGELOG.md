@@ -4,6 +4,10 @@ All notable changes to the ContentHero Skills are documented here. This repo is 
 
 ## [Unreleased]
 
+## 0.2.17
+
+- `video-editing.md`: mixing guidance in the Sound step (the voice leads; read the levels with `view` and `levels` before changing a volume or a keyframe).
+
 ## 0.2.16
 
 - `delete_export` removes one export and its file for good.

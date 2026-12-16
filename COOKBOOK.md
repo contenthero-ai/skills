@@ -73,8 +73,7 @@ not something to improvise.
 1. `import` with `url` if it is on a URL (a video page spends, so `getCost` first), or
    `create_upload`, then the PUT, then `complete_upload` for a local file.
 2. `edit_audio` to isolate the voice or enhance the recording. `getCost` first.
-3. `transcribe` for the text. ⚠️ **It spends and cannot be priced in advance**, so say so before
-   doing it to something long.
+3. `transcribe` for the text. `getCost` first.
 4. Ground and draft the caption from the transcript, then assemble the card as above.
 
 ## Assemble and export in the editor

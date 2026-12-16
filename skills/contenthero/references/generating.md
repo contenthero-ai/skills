@@ -80,7 +80,7 @@ ignored.
 | More resolution, video | `generate_video` | An upscale model: the source in `referenceVideos`, `upscaleFactor` |
 | Speech, music, sound effects | `generate_audio` | Synchronous, no polling |
 | Cleaner audio | `edit_audio` | Isolate a voice, enhance a recording (`media-library.md`) |
-| Audio into text | `transcribe` | ⚠️ Spends, and **cannot be priced first** |
+| Audio into text | `transcribe` | ⚠️ Spends, so price it with `getCost` first |
 
 ## Chaining is the differentiator
 

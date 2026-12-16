@@ -81,10 +81,6 @@ Generation costs the user real credits. Every metered tool takes a `getCost` pre
 nothing and charges nothing. Use it before anything batched, long, or larger than the user is
 likely expecting, and tell them the number.
 
-⚠️ **`transcribe` on an audio file is the one exception: it spends and cannot be priced in
-advance.** Its cost is only knowable afterwards. Say so before transcribing something long. A
-tracked post's video is priced with `getCost` like any other spend.
-
 ### 4. Poll, never re-submit
 
 A slow render is not a failed render. Async work hands back an id; poll it. Re-submitting spends

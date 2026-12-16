@@ -39,12 +39,11 @@ window. Lay the sound onsets beside the cut list: whether cuts land on sounds is
 
 ## 5. Transcribe it
 
-`transcribe` with the post's `contentId` (and `slide`) gives its words. It spends credits, so price
-it with `getCost` and tell the user. It can only be priced once step 1 has downloaded the video,
-because its price comes from the video's length. A long video answers running: call again with the
-same post to follow it, at no charge. For a post's one video, `get_content` with
-`transcript: "segments"` then returns the words timed, which tells you where the voice is in each
-sound window, so you can tell the voice from the music and the effects.
+`transcribe` with the post's `contentId` gives its words; on the video from step 1, ask for
+`wordTimed` (or name a carousel's `slide`), so each word has its own time. It spends credits, so
+price it with `getCost` and tell the user. For a post's one video, `get_content` with
+`transcript: "words"` then tells you where the voice is in each sound window, so you can tell the
+voice from the music and the effects.
 
 ## 6. Synthesize the style
 

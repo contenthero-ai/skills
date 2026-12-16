@@ -4,6 +4,10 @@ All notable changes to the ContentHero Skills are documented here. This repo is 
 
 ## [Unreleased]
 
+## 0.2.18
+
+- Reading a tracked post's words needs no download, and transcribing an audio file is priced with `getCost`: the guidance says so.
+
 ## 0.2.17
 
 - `video-editing.md`: mixing guidance in the Sound step (the voice leads; read the levels with `view` and `levels` before changing a volume or a keyframe).

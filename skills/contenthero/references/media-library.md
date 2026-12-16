@@ -86,10 +86,8 @@ whether they mean hide or destroy, and default to archive.
 background noise, or enhancing a rough recording. It **spends credits**, so preview with
 `getCost` first. It takes a standalone file by url, or audio already in the library.
 
-`transcribe` turns an audio file into text. It **spends credits and cannot be priced in advance**,
-because pricing it would mean reading the file's duration first. It is metered by the length heard,
-so warn the user before transcribing anything long. The transcript comes back inline, no polling.
-A tracked post's video is transcribed the same way and can be priced first: `references/research.md`.
+`transcribe` turns an audio file into text. It **spends credits**, so preview with `getCost` first.
+A tracked post's words are read by its own id and can be priced first: `references/research.md`.
 
 ## Where this meets the rest
 

@@ -71,8 +71,8 @@ Working as designed. `delete_stage` refuses a column holding cards unless you na
 `targetStageId`, and tells you the count. `delete_space` refuses while any card remains, because
 it would cascade to every card, cover, caption, post and schedule on the board.
 
-**Offer `archive` instead.** Nothing in ContentHero is hard-deleted, so archiving is reversible
-and is what the user usually meant.
+**Offer `archive` instead.** Archiving deletes nothing, so it is reversible and is what the user
+usually meant.
 
 ## A publish failed
 

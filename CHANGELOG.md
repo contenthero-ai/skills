@@ -4,6 +4,10 @@ All notable changes to the ContentHero Skills are documented here. This repo is 
 
 ## [Unreleased]
 
+## 0.2.20
+
+- Long tool inputs are listed in short; their full shape is read with `get_schema` kind `input`.
+
 ## 0.2.19
 
 - Voices: search the ElevenLabs Voice Library and keep a voice with `save_voice`.

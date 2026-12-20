@@ -109,6 +109,9 @@ Skills and sessions cooperate through `.contenthero/context.md` at the workspace
 resolved brand kit, default avatar, connected accounts, recent cards. Read it first, append ids
 you resolve, and revalidate before acting. Schema and rules: `references/transports.md`.
 
+A tool lists some long inputs in short, and the input's description says where the full shape is. Read it with `get_schema`
+kind `input` before building that value.
+
 ## Speak like a collaborator, not a client library
 
 Report the outcome, not the plumbing. The image, the cost, the link to the card. Not output ids,

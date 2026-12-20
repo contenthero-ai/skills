@@ -164,7 +164,8 @@ Work a thread in this order: make the change, `comment` with `reply` saying what
 
 `get_schema` with kind `export` first: it tells you what this project can actually be exported as.
 Then `export` to start the render, `get_status` to wait for it, and `get_export` to collect
-the result. `list_exports` lists a project's earlier exports, finished and running: check
+the result. A canvas project exports every visible slide; when only part of the deck is wanted, pass `slides` with those
+slides' ids from `get_project` rather than exporting everything. `list_exports` lists a project's earlier exports, finished and running: check
 it before exporting again, because a second export of the same edit is a second file the user keeps.
 `delete_export` permanently removes one the user no longer wants (it needs `confirm: true`).
 

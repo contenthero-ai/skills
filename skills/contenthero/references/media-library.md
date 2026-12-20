@@ -76,7 +76,7 @@ hidden with `archive`: pass `assetType` plus an id, and `archived: false` to res
 is kept, so archiving is the correct answer almost any time a user says "get rid of" one of these.
 
 Note the contrast with the planner: `delete_space` and `delete_project` really do remove things,
-and `delete_space` cascades to every card on the board. When a user says "delete", work out
+and `delete_space` is refused while the board holds any card. When a user says "delete", work out
 whether they mean hide or destroy, and default to archive.
 
 ## Audio cleanup

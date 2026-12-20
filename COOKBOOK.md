@@ -100,8 +100,8 @@ chat that dies with the session.
 
 1. `archive` with the right `assetType` hides a card, a space, a brand kit section, a project.
    Pass `archived: false` to restore.
-2. ⚠️ **Archived still counts against storage.** If the user is near a limit, say that archiving
-   will not fix it.
+2. A media file is not archived: `trash` with its `mediaId` removes it, frees its storage, and
+   `trashed: false` restores it for 30 days. This is the call when the user is near a storage limit.
 3. `delete_space` and `delete_project` genuinely remove things, and deleting a space cascades to
    every card on it. **When a user says "delete", work out whether they mean hide, and default to
    archive.**

@@ -4,6 +4,11 @@ All notable changes to the ContentHero Skills are documented here. This repo is 
 
 ## [Unreleased]
 
+## 0.2.19
+
+- Voices: search the ElevenLabs Voice Library and keep a voice with `save_voice`.
+- Media files go to the Trash with `trash`; `archive` hides everything that is not a file.
+
 ## 0.2.18
 
 - Reading a tracked post's words needs no download, and transcribing an audio file is priced with `getCost`: the guidance says so.

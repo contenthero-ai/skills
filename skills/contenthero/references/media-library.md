@@ -65,16 +65,15 @@ clear it.
 `share` with `mediaIds` makes a public link to finished generations, or stops sharing one. It is outward-facing, so
 share only when the user asks.
 
-## Nothing is ever hard-deleted
+## Files trash, everything else archives
 
-`archive` hides an asset and takes `archived: false` to restore it. It works across the product,
-not just media: pass `assetType` plus an id for a card, a brand kit, a brand kit section, a
-project, a space and more. **ContentHero never hard-deletes, so this is always reversible**,
-which makes archiving the correct answer almost any time a user says "get rid of this".
+A media file (an upload, another library file, a generation's output) is removed with `trash`: pass its
+`mediaId`. It goes to the same Trash the app uses, stops counting against storage at once, and
+`trashed: false` restores it for 30 days.
 
-⚠️ **Archived is not deleted, and an archived item still counts against storage.** If the user's
-actual problem is that they are near a limit, archiving will not fix it. Say so rather than
-letting them think it did.
+Everything that is not a file (a card, a brand kit, a brand kit section, a project, a space and more) is
+hidden with `archive`: pass `assetType` plus an id, and `archived: false` to restore. An archived item
+is kept, so archiving is the correct answer almost any time a user says "get rid of" one of these.
 
 Note the contrast with the planner: `delete_space` and `delete_project` really do remove things,
 and `delete_space` cascades to every card on the board. When a user says "delete", work out

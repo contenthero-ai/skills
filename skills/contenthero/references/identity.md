@@ -33,11 +33,13 @@ rather than destroying it.
 
 ## Voices
 
-Lip-sync and text-to-speech both need a `voiceId`. `list_voices` to browse, `get_voice` for one.
+Lip-sync and text-to-speech both need a `voiceId`. `list_voices` to browse the account's voices or, with scope
+`library`, the ElevenLabs Voice Library; `get_voice` for one; `save_voice` to keep one or rename it. A generation saves
+the voice it uses.
 
-**Voices are read-only here.** Creating or cloning a voice happens in the app; there is no tool
-for it, so do not promise one. An avatar's `defaultVoiceId` is the natural choice when animating
-that avatar, and using a different voice for a familiar face is usually a mistake worth flagging.
+**Creating or cloning a voice happens in the app**; there is no tool for it, so do not promise one. An avatar's
+`defaultVoiceId` is the natural choice when animating that avatar, and using a different voice for a familiar face is
+usually a mistake worth flagging. A `rateMultiplier` on a voice multiplies the price of a generation with it.
 
 ## Reference sheets
 

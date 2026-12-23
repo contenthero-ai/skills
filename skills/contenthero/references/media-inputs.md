@@ -64,7 +64,7 @@ Pass references in the same order you address them, whatever the scheme.
 
 ### Kling elements (Kling 3.0)
 
-A model whose `promptReferences` declares a named-element scheme and whose `inputTypes` include `elements` accepts Kling elements: groups of images that all depict one entity (a character, prop, location), addressable as `@name`. Pass them on the video reference set as `klingElements: [{ klingElementId }]` (CLI: see `contenthero generate video --help`), alongside a `startFrame` (required). Up to `maxElements` per request. Reference each in the prompt by its `@name`. Kling element images may be URLs or output-ids, so you can generate the angle shots first and assemble a Kling element from them.
+A model whose `promptReferences` declares a named-element scheme and whose `inputTypes` include `elements` accepts Kling elements: groups of images that all depict one entity (a character, prop, location), addressable as `@name`. Pass them on the video reference set as `klingElements`, each inline (`{ name, description, images }`, 2-4 images or one video, not saved) or saved in the app (`{ klingElementId }`, the id the user copies there) (CLI: see `contenthero generate video --help`), alongside a `startFrame` (required). Up to `maxElements` per request. Reference each in the prompt by its `@name`. Inline images may be URLs or output-ids, so you can generate the angle shots first.
 
 ## Rules
 

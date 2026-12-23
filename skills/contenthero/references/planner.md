@@ -143,11 +143,11 @@ derived from the name and is not settable. `update_stage` renames, recolors or m
 
 `delete_stage` needs a `targetStageId` unless the column is empty: the server refuses to silently
 drop the cards in it, tells you how many there are, and moves them in the same transaction.
-`delete_space` refuses outright while it still holds cards, because the delete cascades to every
+`delete` (assetType `space`) refuses outright while it still holds cards, because the delete cascades to every
 card, cover, caption, post and schedule in it. **Archive the board instead** unless the user
 means it.
 
-Tags are per-account labels: `list_tags`, `create_tag`, `update_tag`, `delete_tag`, and attach
+Tags are per-account labels: `list_tags`, `create_tag`, `update_tag`, `delete` (assetType `tag`), and attach
 them when you create or update a card.
 
 ## Where the other workflows meet this one

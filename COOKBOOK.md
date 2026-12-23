@@ -102,6 +102,6 @@ chat that dies with the session.
    Pass `archived: false` to restore.
 2. A media file is not archived: `trash` with its `mediaId` removes it, frees its storage, and
    `trashed: false` restores it for 30 days. This is the call when the user is near a storage limit.
-3. `delete_space` and `delete_project` genuinely remove things. A space is deleted only once it holds
-   no cards. **When a user says "delete", work out whether they mean hide, and default to
+3. `delete` genuinely removes things, named by `assetType` and `id` with `confirm: true`. A space is
+   deleted only once it holds no cards. **When a user says "delete", work out whether they mean hide, and default to
    archive.**

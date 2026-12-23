@@ -4,6 +4,10 @@ All notable changes to the ContentHero Skills are documented here. This repo is 
 
 ## [Unreleased]
 
+## 0.2.21
+
+- The brand kit guide says where to read uploaded fonts: a kit's own in `get_brand_kit`, all of them in `list_brand_kits`.
+
 ## 0.2.20
 
 - Long tool inputs are listed in short; their full shape is read with `get_schema` kind `input`.

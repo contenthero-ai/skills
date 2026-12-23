@@ -13,7 +13,7 @@ anywhere, which is why this file exists.
 ## Find the project before you edit it
 
 `list_projects` to see what exists, `get_project` for one project's full state. `create_project`
-starts a new one; `delete_project` removes it. `import` with `pptxUrl` (a PowerPoint or Google
+starts a new one; `delete` (assetType `project`) removes it. `import` with `pptxUrl` (a PowerPoint or Google
 Slides file) or `canvaDesignId` (a Canva design, through the account's Canva connection) starts a
 new canvas project from a deck, free, with `title` to name it; `export` renders a project
 out. To copy a project, use `duplicate_project`.
@@ -109,7 +109,7 @@ Save a template only when the user asks for one: `create_template` from a code c
 as a copy of another (`fromTemplateId`), or from its fields. A placed copy is a snapshot: changing a template changes
 no clip already placed from it.
 
-`update_template` changes one of the user's own templates and `delete_template` removes one; ContentHero's templates
+`update_template` changes one of the user's own templates and `delete` (assetType `template`) removes one; ContentHero's templates
 are read-only, so copy one to change it.
 
 ## Overlays that stay on their moment
@@ -167,7 +167,7 @@ Then `export` to start the render, `get_status` to wait for it, and `get_export`
 the result. A canvas project exports every visible slide; when only part of the deck is wanted, pass `slides` with those
 slides' ids from `get_project` rather than exporting everything. `list_exports` lists a project's earlier exports, finished and running: check
 it before exporting again, because a second export of the same edit is a second file the user keeps.
-`delete_export` permanently removes one the user no longer wants (it needs `confirm: true`).
+`delete` (assetType `export`) permanently removes one the user no longer wants (it needs `confirm: true`).
 
 `get_transcript` pulls the spoken text out of a project's media, which is what you want for
 captions, subtitles, or feeding a script back into a card.

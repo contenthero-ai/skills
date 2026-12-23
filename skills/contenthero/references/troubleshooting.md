@@ -68,7 +68,7 @@ This is the most common false alarm in the surface:
 ## A delete was refused
 
 Working as designed. `delete_stage` refuses a column holding cards unless you name a
-`targetStageId`, and tells you the count. `delete_space` refuses while any card remains, because
+`targetStageId`, and tells you the count. Deleting a space (`delete`) is refused while any card remains, because
 it would cascade to every card, cover, caption, post and schedule on the board.
 
 **Offer `archive` instead.** Archiving deletes nothing, so it is reversible and is what the user

@@ -25,7 +25,7 @@ until status is `completed`** before feeding it into anything. Handing the id st
 generation gets you an error or an empty reference.
 
 `update_avatar` renames one or changes its default look. Setting the default voice to none clears
-it. `delete_avatar` is a soft delete and **its looks survive**, which matters: deleting an avatar
+it. `delete` (assetType `avatar`) is a soft delete and **its looks survive**, which matters: deleting an avatar
 does not orphan the images you already generated with it.
 
 Looks are added from images you already own, and removing one trashes it with a recovery window
@@ -58,17 +58,13 @@ image. The recipe is in `chaining.md`.
 
 ## Kling elements
 
-A Kling element is Kling 3.0's saved reference for one character, location or prop: 2-4 images (or one video) of it
-under a name, so the subject stays consistent across Kling video generations. `list_kling_elements` to browse,
-`get_kling_element` for one, `create_kling_element` to save a new one, `update_kling_element` to rename or recategorize
-it, `delete_kling_element` to drop it.
+A Kling element is Kling's reference for one character, location or prop: 2-4 images (or one video) of it under a
+name, so the subject stays consistent across Kling video generations. Give one to `generate_video`'s `klingElements`
+and name it in the prompt as `@name`. `get_model` says which models take them and what else they require.
 
-Its images may be output-ids, so generate the angle shots first and assemble the Kling element from them. Category
-`auto` lets the server classify it from its images rather than making you choose. The description is what makes it
-findable later, so write a real one.
-
-Use it through `generate_video`'s `klingElements` by `klingElementId`, and name it in the prompt as `@name`, with a
-`startFrame` alongside. The recipe is in `media-inputs.md`.
+Define it inline (`name`, `description`, `images` or `video`): it is used in that call and not saved. Its images may be
+output-ids, so generate the angle shots first. An element saved in the app is named by `klingElementId`, the id the
+user copies for it there. The recipe is in `media-inputs.md`.
 
 ## Choosing between them
 
@@ -80,7 +76,7 @@ Use it through `generate_video`'s `klingElements` by `klingElementId`, and name 
 | A character, location or prop kept consistent across Kling videos | A Kling element |
 | One-off with no consistency requirement | Nothing here. Just generate. |
 
-Kling elements and avatars overlap in spirit and differ in use: a Kling element is a saved reference that Kling 3.0
+Kling elements and avatars overlap in spirit and differ in use: a Kling element is a reference that Kling
 video generation reads, an avatar is a subject you generate and animate.
 
 ## Cache, then revalidate

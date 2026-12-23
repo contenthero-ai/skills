@@ -28,6 +28,10 @@ one:
   and starts ingesting that account's posts.
 - **Empty, or a copy:** just a name, or `duplicateFrom` an existing kit.
 
+A kit's fonts are set with `typography` on `update_brand_kit`, by family name: a Google font, or one the
+account uploaded. An uploaded font belongs to the account, so any kit can use it. `get_brand_kit` lists the
+ones that kit uses as `uploadedFonts`, and `list_brand_kits` lists all of them.
+
 Refreshing through `update_brand_kit` with `extract: true` re-reads every website and own readable
 account. Empty fields fill, differing filled fields become suggestions, and logos append. A running
 refresh returns 409. `get_brand_kit` includes open suggestions; `resolveSuggestions` on

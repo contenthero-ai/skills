@@ -59,7 +59,7 @@ rendering is not ready: wait for it with `get_status`, then download it.
 ## Organizing
 
 Folders are the structure: `list_folders`, `get_folder`, `create_folder`, `update_folder`,
-`delete_folder`. `favorite` marks something worth finding again, and takes `favorited: false` to
+`delete` with assetType `folder`. `favorite` marks something worth finding again, and takes `favorited: false` to
 clear it.
 
 `share` with `mediaIds` makes a public link to finished generations, or stops sharing one. It is outward-facing, so
@@ -75,8 +75,8 @@ Everything that is not a file (a card, a brand kit, a brand kit section, a proje
 hidden with `archive`: pass `assetType` plus an id, and `archived: false` to restore. An archived item
 is kept, so archiving is the correct answer almost any time a user says "get rid of" one of these.
 
-Note the contrast with the planner: `delete_space` and `delete_project` really do remove things,
-and `delete_space` is refused while the board holds any card. When a user says "delete", work out
+Note the contrast with `delete`, which really does remove things (a space, a project, a brand kit
+and the other kinds it names) and refuses a space while the board holds any card. When a user says "delete", work out
 whether they mean hide or destroy, and default to archive.
 
 ## Audio cleanup

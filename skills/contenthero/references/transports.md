@@ -63,7 +63,8 @@ API keys are scope-gated, and a missing scope is a deliberate boundary, not an o
 |---|---|
 | generate scopes | Making media |
 | `assets:write` | Uploading and attaching media |
-| `planner:write` | Spaces, stages, cards, tags |
+| `planner:write` | Spaces, stages, cards, planner tags |
+| `library:write` | Media names, descriptions and media tags |
 | `publish:write` | Publishing to live accounts |
 | `brandkit:read` / `brandkit:write` | Reading and editing brand context |
 | `editor:write` | Timeline and canvas edits |

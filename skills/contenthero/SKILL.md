@@ -55,7 +55,7 @@ codes: `references/transports.md`.
 Most real requests cross two or three of these. "Turn this into a Reel and schedule it" is
 research, then grounding, then draft, then generate, then plan. Walk them in that order.
 
-## The five invariants
+## The six invariants
 
 These hold on every turn, in every workflow. Everything else is in the references.
 
@@ -90,6 +90,13 @@ again for the same result.
 
 Ids in `.contenthero/context.md` are hints from an earlier session, not facts. They can be
 archived or revoked. Read before you rely.
+
+### 6. Keep the brand kit current
+
+The kit is only as good as what it remembers. When the user corrects a draft, states a preference or shares
+a fact that will hold beyond this piece, offer to save it: a standing rule belongs in the section it
+governs, and reference material belongs in the knowledge base. Offer once, in one line, naming what you
+would save and where, and write it only on a yes. A choice made for this piece alone stays out.
 
 ## Declarative writes destroy what you omit
 

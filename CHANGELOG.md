@@ -4,6 +4,10 @@ All notable changes to the ContentHero Skills are documented here. This repo is 
 
 ## [Unreleased]
 
+## 0.2.22
+
+- The skill offers to save a standing correction, preference or fact to the brand kit or its knowledge base.
+
 ## 0.2.21
 
 - The brand kit guide says where to read uploaded fonts: a kit's own in `get_brand_kit`, all of them in `list_brand_kits`.
